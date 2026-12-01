@@ -10,7 +10,7 @@ Trabalho da disciplina de Física, feito por Natália.
 Precisa só do Python 3 com tkinter (no Ubuntu: `sudo apt install python3-tk`, se não vier instalado).
 
 ```
-python3 sinuca.py
+python3 colisoes.py
 ```
 
 A janela abre e a simulação começa na hora, com os valores padrão.
