@@ -18,7 +18,7 @@ A janela abre e a simulação começa na hora, com os valores padrão.
 Também dá pra escolher os parâmetros pela linha de comando:
 
 ```
-python3 sinuca.py -n 30 --vel 300 --dt 0.001 --largura 1000 --altura 700
+python3 colisoes.py -n 30 --vel 300 --dt 0.001 --largura 1000 --altura 700
 ```
 
 | Opção | O que é | Padrão |
@@ -29,7 +29,7 @@ python3 sinuca.py -n 30 --vel 300 --dt 0.001 --largura 1000 --altura 700
 | `--vel` | velocidade média (pixels/s) | 200 |
 | `--dt` | intervalo de tempo da integração (s) | 0.002 |
 
-Para ver a lista de opções: `python3 sinuca.py -h`
+Para ver a lista de opções: `python3 colisoes.py -h`
 
 ## Controles
 
@@ -52,7 +52,7 @@ Nas colisões entre esferas o momento linear total se conserva. Ele só varia qu
 
 ## Arquivos
 
-- `sinuca.py`: código da simulação.
+- `colisoes.py`: código da simulação.
 
 ## Vídeo
 
